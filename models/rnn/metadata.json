@@ -1,0 +1,5 @@
+{
+  "column": "Sunspot Number",
+  "steps": 12,
+  "validation_scaled_mse": 0.0032099015079438686
+}
