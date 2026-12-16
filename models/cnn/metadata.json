@@ -1,0 +1,16 @@
+{
+  "classes": [
+    "daisy",
+    "dandelion",
+    "roses",
+    "sunflowers",
+    "tulips"
+  ],
+  "size": [
+    180,
+    180
+  ],
+  "channels": "RGB",
+  "divide_by": 255,
+  "validation_accuracy": 0.5
+}
