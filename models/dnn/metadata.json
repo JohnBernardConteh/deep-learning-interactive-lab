@@ -1,0 +1,11 @@
+{
+  "features": [
+    "X1",
+    "X2"
+  ],
+  "classes": [
+    "0",
+    "1"
+  ],
+  "validation_accuracy": 0.862500011920929
+}
