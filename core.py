@@ -45,3 +45,12 @@ def title(tag,name):
     st.caption("JOHN BERNARD CONTEH    /    DEEP LEARNING LAB    /    "+tag)
     st.title(name)
     st.sidebar.caption("Research demonstration · December 2026")
+    st.sidebar.link_button("View on GitHub", REPOSITORY, icon=":material/code:", width="stretch")
+
+
+REPOSITORY = "https://github.com/JohnBernardConteh/deep-learning-interactive-lab"
+
+
+def github_footer():
+    st.divider()
+    st.link_button("View source on GitHub", REPOSITORY, icon=":material/code:", type="primary")
