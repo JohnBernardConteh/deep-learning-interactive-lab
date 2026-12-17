@@ -19,3 +19,5 @@ with b:
     plot["Size"]=15
     plot=pd.concat([plot,pd.DataFrame([dict(X1=values[0],X2=values[1],Group="Your input",Size=240)])])
     st.scatter_chart(plot,x="X1",y="X2",color="Group",size="Size")
+
+github_footer()

@@ -12,3 +12,5 @@ st.markdown("""
 """)
 st.link_button("Explore coursework plots on GitHub","https://github.com/JohnBernardConteh/deep-learning-interactive-lab/tree/main/results")
 st.caption("Coursework plots may come from earlier runs.")
+
+github_footer()

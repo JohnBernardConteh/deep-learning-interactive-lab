@@ -22,3 +22,5 @@ if f:
     b.subheader(m["classes"][int(scores.argmax())].title())
     for i in scores.argsort()[::-1]:
         b.progress(float(scores[i]),text=f'{m["classes"][i].title()} · {scores[i]:.1%}')
+
+github_footer()

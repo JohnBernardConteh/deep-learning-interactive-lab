@@ -17,3 +17,5 @@ chart=window.rename("Observed").to_frame().reindex([*window.index,target])
 chart.loc[[end,target],"Forecast"]=[window.iloc[-1],y]
 st.line_chart(chart,color=["#147D73","#E17E32"])
 st.caption("Uses the preceding 12 months. Earlier dates can overlap training data. The last month in the CSV may be historical.")
+
+github_footer()
